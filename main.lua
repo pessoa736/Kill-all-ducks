@@ -9,8 +9,19 @@
 -- clock:   3.58
 -- lua:     5.5
 
+require "duck"
+t = 0
+
+function BOOT()
+ ducks = create_ducks_space({spawzone_x = 0, spawzone_w = 240})
+end
 
 
 function TIC()
+ if t%120==0 then trace(#ducks);ducks:launch() end
+	ducks:update()
+	cls()
 	
+	ducks:draw()
+	t=t+1
 end
