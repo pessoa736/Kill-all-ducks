@@ -18,10 +18,13 @@ end
 
 
 function TIC()
- if t%120==0 then trace(#ducks);ducks:launch() end
+ if t%2==0 then trace(#ducks);ducks:launch() end
 	ducks:update()
 	cls()
 	
 	ducks:draw()
+	
+	
 	t=t+1
 end
+
