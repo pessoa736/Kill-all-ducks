@@ -18,7 +18,9 @@ end
 
 
 function TIC()
- if t%2==0 then trace(#ducks);ducks:launch() end
+ if t%30==0 and #ducks< 10  then 
+  trace(#ducks);ducks:launch() 
+ end
 	ducks:update()
 	cls()
 	
